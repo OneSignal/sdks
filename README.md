@@ -12,7 +12,7 @@
   <hr />
 </div>
 
-OneSignal makes engaging customers simple and is the fastest, most reliable service to send push notifications, in-app messages, SMS, and emails.
+OneSignal is a customer engagement platform for email, push, SMS, and in-app messages.
 
 
 # Mobile SDKs
